@@ -28,16 +28,16 @@ If that differs, point `JIELI_TOOLCHAIN` at an installation of the stated toolch
 
 ```sh
 unset X0X_FONTSET X0X_FONT_DIRS OM_CDC JIELI_DOCKER_IMAGE
-./build.sh
+sh build.sh
 python3 -c 'import hashlib, pathlib; p=pathlib.Path("build/chimes-1.4.12.fwsc"); print(hashlib.sha256(p.read_bytes()).hexdigest())'
 ```
 
-The installable package is `build/chimes-1.4.12.fwsc`. The build also produces the application in `build/omni.bin` and the update loader in `build/loader/ota.bin`. To build with a different product version, pass `--release X.Y.Z` to `./build.sh`. Its package identity and checksum will change.
+The installable package is `build/chimes-1.4.12.fwsc`. The build also produces the application in `build/omni.bin` and the update loader in `build/loader/ota.bin`. To build with a different product version, pass `--release X.Y.Z` to `sh build.sh`. Its package identity and checksum will change.
 
 ## Run the tests
 
 ```sh
-tests/run.sh
+sh tests/run.sh
 ```
 
 The host suites cover the original voice references, wind-chime strikes and tuning, effects, noise, the physical controls and saved settings, the 3D display, and both stages of the simulated USB update. The seven numbered WAVs in `previews/Sound Auditions` are fixtures for the voice comparison, including the unselected thumb piano. The tests create temporary executables and exercise simulated device storage.
@@ -45,8 +45,8 @@ The host suites cover the original voice references, wind-chime strikes and tuni
 You can also test a downloaded package directly. With one package, the loader starts with three altered application sectors and checks that it restores all three. To exercise migration from a particular earlier release, pass both packages in this order.
 
 ```sh
-tests/run.sh /path/to/current.fwsc
-tests/run.sh /path/to/current.fwsc /path/to/previous.fwsc
+sh tests/run.sh /path/to/current.fwsc
+sh tests/run.sh /path/to/current.fwsc /path/to/previous.fwsc
 ```
 
 After installing, `python tools/check_playback.py` reports the six pitches currently loaded on the FM-1 and measures its audio blocks and animation for six seconds. Add `--test-notes` to play six MIDI strikes and read both stereo channels before and after the physical Master knob. This check keeps the current preset and volume setting.
