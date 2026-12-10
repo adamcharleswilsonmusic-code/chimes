@@ -2,9 +2,7 @@
   "displayname": "Chimes",
   "author": "Trust This Mechanism",
   "what": "Six tuned wind chimes for the M-VAVE FM-1. Play the tubes with keys or MIDI, let simulated gusts play them, and shape the tuning, wind, ring, echo and reverb.",
-  "kinds": [
-    "synth"
-  ],
-  "image": "chimes.png",
+  "kinds": ["synth"],
+  "image": "previews/Wind Chimes - Pearled Aluminum.png",
   "sounds": "own: original Pearled Aluminum strikes synthesized with a custom patch and original DSP audition fixtures"
 }

@@ -1,0 +1,3 @@
+# Optional for regenerating the font or rendering image previews.
+# The default firmware build uses the release glyphs and Python's standard library.
+Pillow==11.3.0
