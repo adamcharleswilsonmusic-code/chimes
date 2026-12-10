@@ -4,7 +4,7 @@
   "kinds": [
     "synth"
   ],
-  "image": "previews/Wind Chimes - Pearled Aluminum.png",
+  "image": "chimes.png",
   "cheat": "https://github.com/adamcharleswilsonmusic-code/chimes/releases/download/v1.4.12-rc.1/chimes-quick-start.pdf",
   "sounds": "own: original Pearled Aluminum strikes synthesized with a custom patch and original DSP audition fixtures",
   "verify": "hub-d5a7912b"
